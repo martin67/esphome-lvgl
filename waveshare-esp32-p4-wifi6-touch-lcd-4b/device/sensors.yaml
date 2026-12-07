@@ -60,7 +60,7 @@ sensor:
   #   lvgl.yaml → temperatures label (id: temperatures)
   # ===========================================================================
   - platform: homeassistant
-    entity_id: sensor.office_temperature
+    entity_id: sensor.hobeian_zg_227z_temperatur_2
     id: office_temperature
     on_value:
       - lvgl.label.update:
