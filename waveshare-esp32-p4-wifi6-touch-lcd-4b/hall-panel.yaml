@@ -1,8 +1,8 @@
 # Waveshare ESP32-P4-WIFI6-Touch-LCD-4B
 substitutions:
-  name: "your-device-name"
-  friendly_name: "Your Room Sensor"
-  room: "Your Room"
+  name: "hall-panel"
+  friendly_name: "Kontrollpanel"
+  room: "Hall"
 
 # Wifi Setup
 wifi:
@@ -13,6 +13,6 @@ wifi:
 # Packages
 packages:
   setup:
-    url: https://github.com/jtenniswood/esphome-lvgl/
+    url: https://github.com/martin67/esphome-lvgl/
     file: waveshare-esp32-p4-wifi6-touch-lcd-4b/package.yaml
     refresh: 1sec
